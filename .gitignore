@@ -4,7 +4,9 @@ opencver/opencvVideosEx/
 
 
 .vscode/
+.venv/
 
 ActualProject/models/*
+!ActualProject/models/.gitkeep
 
 

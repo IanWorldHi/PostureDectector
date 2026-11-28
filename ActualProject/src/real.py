@@ -6,7 +6,7 @@ model = YOLO("../models/yolo26n-pose.pt")
 #constants keypoints
 NOSE = 0
 L_SHOULDER = 5
-R_SHOULDER = 6
+R_SHOULDER = 6  
 
 #kinda useless now
 def rescaleFrame(frame, scale=1.00):
