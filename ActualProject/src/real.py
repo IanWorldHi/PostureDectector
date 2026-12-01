@@ -1,7 +1,10 @@
+from pathlib import Path
 from ultralytics import YOLO
 import cv2 as cv
 
-model = YOLO("../models/yolo26n-pose.pt")
+HERE = Path(__file__).resolve().parent
+MODEL_PATH = HERE / "../models/yolo26n-pose.pt"
+model = YOLO(MODEL_PATH)
 
 #constants keypoints
 NOSE = 0
